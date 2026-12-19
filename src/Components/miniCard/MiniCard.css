@@ -1,0 +1,99 @@
+.minicard-main{
+    height: 9.5rem;
+    width: 10.5rem;
+    /* box-shadow: 1px 0px 10px rgb(185, 162, 162); */
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10%;
+    align-items: center;
+    /* background-color: rgb(184, 147, 92); */
+    background: #e6dbc1;
+    box-shadow: 0 0 5px white, 0 0 10px rgb(100, 39, 69);
+    background: linear-gradient(190deg, rgb(161, 128, 141) 0%, rgb(99, 103, 138) 100%);
+    cursor: pointer;
+    margin: 1rem 0.3rem;
+    transition: 0.5s ease-in-out;
+}
+
+.minicard-main:hover{
+     box-shadow: 1px 0px 10px rgb(167, 134, 134);
+    background: #7c7572;
+    /* color: rgb(177, 174, 174); */
+background: linear-gradient(347deg, rgb(143, 142, 141) 31%, rgb(159, 127, 161) 100%);
+scale: 1.1;
+
+}
+
+.minicard-img{
+    height: 6rem;
+    width: 6rem;
+    /* box-shadow: 1px 1px 5px gray; */
+    
+   
+}
+
+.minicard-img img{
+    height: 100%;
+    border-radius: 5px;
+    object-fit: fill;
+}
+
+.minicard-text{
+    height: 20%;
+    width: 75%;
+    text-align: center;
+    color: rgb(54, 53, 53);
+    font-size: 1.1rem;
+    font-weight: 300;
+    font-family:'Times New Roman', Times, serif;
+    /* text-shadow: 1px 1px 1px rgb(59, 58, 58); */
+}
+
+
+@media (min-width: 250px) and (max-width: 700px) {
+
+    .minicard-main {
+        height: 6rem;
+        width: 5.5rem;
+        padding: 0.4rem;
+        gap: 6px;
+        margin: 0.5rem 0.2rem;
+        border-radius: 5px;
+        background: #e6dbc1;
+    box-shadow: 0 0 5px white, 0 0 10px rgb(100, 39, 69);
+    background: linear-gradient(190deg, rgb(161, 128, 141) 0%, rgb(99, 103, 138) 100%);
+        box-sizing: border-box;
+    }
+ 
+    .minicard-main:hover {
+        scale: 1.05;
+    }
+
+    .minicard-img {
+        height: 5rem;
+        width: 5rem;
+        box-shadow: 1px 1px 4px gray;
+        border-radius: 5px;
+        overflow: hidden;
+
+    }
+
+    .minicard-img img {
+        height: 100%;
+        width: 100%;
+        object-fit:fill;
+        border-radius: 5px;
+    }
+
+    .minicard-text {
+        height: auto;
+        width: 90%;
+        text-align: center;
+        color: rgb(235, 225, 225);
+        font-size: 0.6rem;
+        font-weight: 400;
+        margin: 0;
+    }
+}

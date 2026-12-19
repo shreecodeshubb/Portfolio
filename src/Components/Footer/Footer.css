@@ -1,0 +1,133 @@
+.footer-main{
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4rem;
+    gap: 10px;
+    margin-bottom: 2rem;
+   background-color: rgb(5, 5, 5);
+    color: rgb(233, 230, 224);
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    
+}
+
+
+.info-div{
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    border: 1px solid black;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+     border-right: 1px solid rgba(255, 255, 255, 0.08);
+
+}
+
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: rgb(161, 21, 21);
+}
+
+.pages-div{
+    display: flex;
+    flex: 1;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+     border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+.about-div{
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-left: 1rem;
+    
+}
+
+
+@media (min-width: 250px) and (max-width: 700px) {
+
+    .footer-main {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 2rem 1rem;
+        gap: 2rem;
+        margin-bottom: 1rem;
+
+        box-sizing: border-box;
+    }
+
+    .info-div {
+        width: 100%;
+        height: auto;
+        flex: none;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 0.7rem;
+        padding: 1rem 0;
+
+        border: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .pages-div {
+        width: 100%;
+        height: auto;
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0.7rem;
+        padding: 1rem 0;
+        border: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .about-div {
+        width: 100%;
+        height: auto;
+        flex: none;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 0.7rem;
+        padding: 1rem 0;
+
+        text-align: center;
+    }
+
+    .footer-main h1 {
+        font-size: 1.3rem;
+        margin: 0;
+    }
+}

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Smooch&display=swap');
+
+nav{
+    height: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    padding: 6vh 3vw;
+    
+}
+
+.logo{
+   height: 3rem;
+   width: auto;
+   text-align: center;
+   display: flex;
+   overflow: hidden;
+   background: transparent;
+   cursor: pointer;
+   /* border-radius: 50%; */
+   /* box-shadow: 1px 1px 4px rgb(29, 27, 27); */
+}
+
+.logo-text{
+   font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #722153;
+  white-space: nowrap;
+  font-family: "Smooch", cursive;
+  background: transparent;
+  text-shadow: 1px 1px 2px rgb(36, 35, 35);
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    list-style-type: none;
+    color: rgb(29, 25, 25);
+    cursor: pointer;
+    font-weight: 400;
+    background: transparent;
+}
+
+ul li{
+    background: transparent;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    /* text-shadow: 1px 1px 2px black; */
+}
+
+
+li:hover{
+    color: rgb(134, 23, 75);
+}
+
+
+
+@media (min-width: 250px) and (max-width: 540px) {
+  nav {
+     height: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    padding: 4vh 2vw;
+  }
+  .logo{
+   height: 1.5rem;
+   width: auto;
+   text-align: center;
+   display: flex;
+   overflow: hidden;
+   background: transparent;
+   cursor: pointer;
+}
+   .logo-text {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+
+
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style-type: none;
+    color: rgb(41, 34, 34);
+    cursor: pointer;
+    font-weight: 400;
+    background: transparent;
+    font-family:'Times New Roman', Times, serif;
+    padding: 0;
+    margin: 0;
+
+}
+
+    ul li {
+        background: transparent;
+        font-size: 12px;
+        /* text-shadow: 1px 1px 2px black; */
+    }
+}
+
+
+
+
