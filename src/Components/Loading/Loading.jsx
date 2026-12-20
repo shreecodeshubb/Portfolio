@@ -1,5 +1,5 @@
 import loading from "../../assets/loading-gif.mp4"
-import bgImage from "../../assets/hero-bg.jpg"
+
 function Loading() {
   return (
     <div className="min-h-screen w-screen bg-amber-50 flex justify-center items-center "

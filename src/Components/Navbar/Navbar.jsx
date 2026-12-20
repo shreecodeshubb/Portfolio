@@ -27,7 +27,8 @@ function Navbar() {
         <li><Link to="/">Home</Link></li>
         <li><Link to="/about">About Me</Link></li>
         <li><Link to="/skills">Skills</Link></li>
-        <li>Projects</li>
+        <li><Link to="https://github.com/shreecodeshubb/">Projects</Link></li>
+        <li><Link to="/hobbies/explore">Hobbies</Link></li>
       </ul>
     </nav>
   )

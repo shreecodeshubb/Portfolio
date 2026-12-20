@@ -5,7 +5,7 @@ import { lazy,Suspense } from 'react';
 const About = lazy(()=> import ("./Pages/About/About.jsx"));
 const Skills = lazy(()=> import ("./Pages/Skills/Skills.jsx"));
 const LandingPage = lazy(()=> import ("./Pages/LandingPage.jsx"));
-
+const ExploreHobbies = lazy(()=> import ("./Pages/ExploreHobbies/ExploreHobbies.jsx"));
 
 
 import Navbar from "./Components/Navbar/Navbar.jsx"
@@ -24,6 +24,7 @@ function App() {
   <Route path='/' element={<LandingPage/>}/>
   <Route path='/about' element={<About/>}/>
   <Route path='/skills' element={<Skills/>} />
+  <Route path='/hobbies/explore' element={<ExploreHobbies/>}/>
  </Routes>
 
 <Footer/>

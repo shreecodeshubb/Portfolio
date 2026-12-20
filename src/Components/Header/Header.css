@@ -86,8 +86,9 @@ header{
 
 .hero-btn2{
     padding: 1rem 4rem;
-    background-color: rgb(68, 63, 63);
-     box-shadow: 0 0 10px #2c2b2b;
+   background: #333333;
+background: radial-gradient(circle, rgba(51, 51, 51, 1) 23%, rgba(75, 76, 76, 1) 77%, rgba(111, 113, 115, 1) 100%);
+     box-shadow: 0 0 6px #181717;
   transition: 0.3s ease;
     border-radius: 20px;
     font-weight: 800;
