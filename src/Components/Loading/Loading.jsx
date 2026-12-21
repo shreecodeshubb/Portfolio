@@ -2,10 +2,11 @@ import loading from "../../assets/loading-gif.mp4"
 
 function Loading() {
   return (
-    <div className="min-h-screen w-screen bg-amber-50 flex justify-center items-center "
+    <div className="min-h-screen w-screen bg-black flex justify-center items-center "
     >
 
-        <div className="h-[70vh] w-[60vw]"> <video src={loading}
+        <div className="h-90 w-90 flex items-center jus"> <video className="w-full h-full" src={loading}
+
         autoPlay
         muted
         playsInline></video> </div>

@@ -24,7 +24,7 @@ useEffect(()=>{
       ease: "power3.out",
       scrollTrigger:{
         trigger: headRef.current,
-        start: "top 80%",
+        start: "top 90%",
         toggleActions: "play reset play reset",
       }
   })

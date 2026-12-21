@@ -1,5 +1,5 @@
 .footer-main{
-    height: 40vh;
+    height: 30vh;
     width: 100%;
     display: flex;
     justify-content: space-between;
@@ -32,7 +32,7 @@ h1{
     font-family: 'Times New Roman', Times, serif;
     font-weight: 500;
     font-size: 1.5rem;
-    color: rgb(161, 21, 21);
+    color: rgb(216, 119, 184);
 }
 
 .pages-div{
@@ -68,14 +68,12 @@ h1{
         min-height: auto;
 
         display: flex;
-        flex-direction: column;
+        flex-direction: column-reverse;
         justify-content: center;
         align-items: center;
-
         padding: 2rem 1rem;
         gap: 2rem;
         margin-bottom: 1rem;
-
         box-sizing: border-box;
     }
 
@@ -115,15 +113,15 @@ h1{
         height: auto;
         flex: none;
 
-        display: flex;
-        flex-direction: column;
+        display: none;
+        /* flex-direction: column;
         justify-content: center;
         align-items: center;
 
         gap: 0.7rem;
         padding: 1rem 0;
 
-        text-align: center;
+        text-align: center; */
     }
 
     .footer-main h1 {

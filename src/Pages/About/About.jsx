@@ -14,7 +14,7 @@ function About() {
      });
 
      gsap.from(split.lines,{
-      y:-20,
+      y:-10,
       duration:1,
        stagger: 0.09,
        opacity:0,
@@ -44,7 +44,7 @@ function About() {
     viewport={{amount: 0.3}}>
         
        
-          <div> <h1>Little bit about me</h1></div>
+          <div> <h1>Little bit about me </h1></div>
            
 <div className="about-content">
 
@@ -61,8 +61,12 @@ Beyond coding, I have a creative side too. I enjoy singing, playing guitar, sket
 I love balancing logic with creativity , whether it's solving a programming problem, building something from scratch, sketching a face, or learning a new song.
 
 I'm always curious, always creating, and always learning something new.
+<br />
+<br />
+<span className="center block">— that's all about me ♡</span>
 
 </p>
+{/* <br /> */}
        </div>
     </motion.div>
   )

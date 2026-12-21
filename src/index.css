@@ -21,6 +21,6 @@
     background-size: cover;
     background-position: center; */
    background: #f7a6c9;
-background: radial-gradient(circle, rgba(247, 166, 201, 1) 16%, rgba(174, 178, 181, 1) 100%);
+background: radial-gradient(circle, rgba(247, 166, 201, 1) 16%, rgb(157, 148, 196) 100%);
 
 }

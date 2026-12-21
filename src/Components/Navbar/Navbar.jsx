@@ -31,7 +31,7 @@ function Navbar() {
     <nav >
          {/* Logo */}
       <div className="logo">
-       <span className="logo-text"> <Link to="/">Puja Dey</Link></span>
+       <span className="logo-text"> <Link to="/">P.Code</Link></span>
        {/* <img src={logo} alt="logo" /> */}
       </div>
 
