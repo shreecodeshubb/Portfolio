@@ -3,13 +3,26 @@ import {Link} from 'react-router-dom';
 import { useEffect, useRef } from "react";
 import logo from "../../assets/Pro-pic.jpg"
 function Navbar() {
-   const gsap = window.gsap;
+   const {gsap,SplitText} = window;
+   gsap.registerPlugin(SplitText);
 
-   gsap.from(".logo-text", {
-    x: 200,
-    duration:1
-   })
+  
 
+  useEffect(()=>{
+   const split = SplitText.create(".logo-text", {
+    type:"words"
+   });
+
+ gsap.from(split.words, {
+    y: -100,
+    duration:0.8,
+     stagger: 0.1
+   });
+
+   return ()=>{
+    split.revert();
+   }
+  },[])
    
 
 

@@ -18,7 +18,9 @@
     
 
 }
-
+/* .about-content p .char {
+  display: inline-block;
+} */
 .about-main h1{
     font-size: 2rem;
     text-align: center;
